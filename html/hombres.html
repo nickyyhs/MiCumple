@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inspo outfit hombres</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Noto+Serif:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <style>
+      body {
+        background-color: #9fbae7;
+        color: #081147;
+       font-family: "Noto Serif", serif;
+      }
+
+      h1.inspo,
+      h2.inspo {
+        text-align: center;
+        font-weight: 700;
+      }
+
+      h1.inspo {
+        font-size: 2.5rem;
+        margin-top: 2rem;
+      }
+
+      h2.inspo {
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+      }
+
+      .divider {
+        width: 80px;
+        height: 4px;
+        background-color: #081147;
+        margin: 0 auto 2rem auto;
+        border-radius: 2px;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .gallery-item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 1rem;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+      }
+
+      .gallery-item:hover {
+        transform: translateY(-6px);
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.05);
+      }
+
+      .overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 0.8rem;
+        background: rgba(8, 17, 71, 0.6);
+        color: white;
+        font-size: 0.9rem;
+        text-align: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .gallery-item:hover .overlay {
+        opacity: 1;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1 class="inspo">Inspo de outfit para</h1>
+    <h2 class="inspo">El mejor día del año</h2>
+    <div class="divider"></div>
+
+    <section class="container mb-5">
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="../imagenes/img5.jpg" alt="outfit 1" />
+          <div class="overlay">Camisa y zapatos</div>
+        </div>
+        <div class="gallery-item">
+          <img src="../imagenes/img6.jpeg" alt="outfit 2" />
+          <div class="overlay">Elegante con zapatillas</div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
